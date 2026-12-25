@@ -85,7 +85,7 @@ export function App() {
         <div className="wrap">
           <p>Built by Gabriel Murillo, AI and data engineer in Bogotá.</p>
           <nav aria-label="Links">
-            <a href="https://portfolio-gabriel-murillo.vercel.app">Portfolio</a>
+            <a href="https://gabrielmurillo.dev">Portfolio</a>
             <a href="https://github.com/GabrielSMurillo/agent-release-check">Code on GitHub</a>
             <a href="https://www.linkedin.com/in/gabriel-santiago-murillo01/">LinkedIn</a>
           </nav>
